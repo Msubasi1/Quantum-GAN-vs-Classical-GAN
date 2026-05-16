@@ -1,0 +1,20 @@
+# Classical deep learning stack
+torch>=2.0
+torchvision>=0.15
+
+# Quantum computing
+qiskit>=1.0
+qiskit-aer>=0.13
+qiskit-ibm-runtime>=0.20
+pylatexenc>=2.10
+
+# GAN evaluation metrics
+torchmetrics[image]>=1.0
+torch-fidelity>=0.3
+pytorch-fid>=0.3
+
+# Plotting and circuit visualization
+matplotlib>=3.6
+numpy>=1.24
+networkx>=3.0
+graphviz>=0.20
